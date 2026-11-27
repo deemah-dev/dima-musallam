@@ -47,7 +47,7 @@ export class Dvld {
           {
             id: 3,
             title: 'Successful Login Flow',
-            url: '',
+            url: 'https://www.youtube.com/embed/zl2DrNFqYEs?si=vRq1tz-3FpI392pZ',
           },
         ],
       },
@@ -60,7 +60,7 @@ export class Dvld {
           {
             id: 1,
             title: 'Filter & Search People',
-            url: '',
+            url: 'https://www.youtube.com/embed/jan1XKGyKxk?si=X1EMVJ0cYGPlBiBb',
           },
           {
             id: 2,
@@ -70,7 +70,7 @@ export class Dvld {
           {
             id: 3,
             title: 'View Info, Edit & Delete Person',
-            url: '',
+            url: 'https://www.youtube.com/embed/sVCb9ky2OvI?si=Nx-KkgZb6hRNINWW',
           },
         ],
       },
@@ -88,7 +88,7 @@ export class Dvld {
           {
             id: 2,
             title: 'Update Password · Activate/Deactivate · Delete',
-            url: '',
+            url: 'https://www.youtube.com/embed/SzbBT_uTXqU?si=wuNGftyh90vZfDvz',
           },
         ],
       },
@@ -106,7 +106,7 @@ export class Dvld {
           {
             id: 2,
             title: 'Schedule, Take & Retake Tests (Applies to All Three Stages)',
-            url: '',
+            url: 'https://www.youtube.com/embed/es-R-6karUs?si=f1mM5b42auW9GIAU',
           },
           {
             id: 3,
@@ -137,7 +137,7 @@ export class Dvld {
           {
             id: 1,
             title: 'Renew Local License',
-            url: '',
+            url: 'https://www.youtube.com/embed/-uqv0OHat-c?si=i21iGsDZVb2rNxXU',
           },
         ],
       },
@@ -168,7 +168,7 @@ export class Dvld {
           {
             id: 2,
             title: 'Release a Detained License',
-            url: '',
+            url: 'https://www.youtube.com/embed/tbGGLyVmAQM?si=0bdLM1Wofz41XtGk',
           },
         ],
       },
