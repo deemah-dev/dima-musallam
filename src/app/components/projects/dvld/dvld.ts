@@ -150,7 +150,7 @@ export class Dvld {
           {
             id: 1,
             title: 'Replace Local License',
-            url: '',
+            url: 'https://www.youtube.com/embed/DuI22GjeSWE?si=al1MZk6G4LxjH5zY',
           },
         ],
       },
